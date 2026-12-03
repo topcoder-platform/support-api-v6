@@ -13,6 +13,8 @@ peerDependencyRules:
     - react-dom
 
 overrides:
+  fast-xml-parser@^5: 5.12.1
+  cross-spawn@^7: 7.1.0
   'effect@^3': 3.22.1
   'proxy-addr': 2.0.8
   'axios': 1.20.0
