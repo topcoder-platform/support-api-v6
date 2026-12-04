@@ -15,5 +15,8 @@
   "branch": "develop",
   "images": {
     "support-api-v6": "support-api-v6"
+  },
+  "imageUsers": {
+    "support-api-v6": "node"
   }
 }
