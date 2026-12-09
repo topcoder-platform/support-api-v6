@@ -15,5 +15,13 @@
   "branch": "develop",
   "images": {
     "support-api-v6": "support-api-v6"
+  },
+  "imageUsers": {
+    "support-api-v6": "node"
+  },
+  "devJwtParameters": {
+    "support-api-v6": [
+      "/config/common/global-appvar/JWT_ISSUER_POLICIES"
+    ]
   }
 }
