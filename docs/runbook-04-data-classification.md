@@ -1,5 +1,11 @@
 # support-api-v6 — Data flow and classification
 
+## Personally identifiable information (PII)
+
+**Tickets and attachments.** Ticket owners, responders and assignees are identified by user IDs or handles. Ticket and reply text and uploaded attachments can include names, contact details, screenshots or other personal documents provided by a member. Apply ticket visibility to transcript exports and attachment links. [schema.prisma](../prisma/schema.prisma) · [tickets.controller.ts](../src/tickets/tickets.controller.ts) · [attachments.controller.ts](../src/attachments/attachments.controller.ts)
+
+**Notifications.** Email delivery resolves recipients for member or staff notifications. Keep addresses, ticket excerpts and attachment capabilities within the authorized support and delivery workflows. [notification-outbox.service.ts](../src/notifications/notification-outbox.service.ts)
+
 ## Data in motion
 
 Derive the member from the bearer token. Create the ticket or reply and persist its state, including relevant read and assignment metadata. Notification work is durable in the outbox. A delayed email or Slack notification is investigated separately from the committed ticket timeline.
